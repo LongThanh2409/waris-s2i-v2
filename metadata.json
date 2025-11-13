@@ -1,0 +1,6 @@
+{
+  "name": "Waris S2i v2",
+  "description": "Một công cụ AI giúp chuyển đổi kịch bản thành chuỗi hình ảnh. Tải lên kịch bản, xác định phong cách và xem Gemini tạo ra các câu lệnh và hình ảnh. Bao gồm cả phương án dự phòng sử dụng Stability AI cho các câu lệnh không được mô hình chính hỗ trợ.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
